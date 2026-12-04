@@ -1,7 +1,7 @@
 name: "Govee LAN Bridge"
 version: "2.1"
 slug: "govee_lan_bridge"
-description: "Lokale Zonen-Steuerung für Govee H60B0"
+description: "Local per-section and per-segment LAN control for Govee lights"
 arch:
   - amd64
   - aarch64
