@@ -1,6 +1,6 @@
 # Govee LAN Bridge – Home Assistant Add-on
 
-A Home Assistant Add-on wrapper for **[govee-lan-bridge](https://github.com)** (`swilli23/govee-lan-bridge:2`).
+A Home Assistant Add-on wrapper for **[govee-lan-bridge](https://github.com/JinjAdmin/govee-lan-bridge.git)** (`swilli23/govee-lan-bridge:2`).
 
 This add-on lets you run the Govee LAN Bridge natively inside **Home Assistant OS (HAOS)** / Supervised without triggering the *Unsupported software (ADR-0014)* warning from standalone Docker containers, and provides native UI configuration fields for your MQTT credentials.
 
