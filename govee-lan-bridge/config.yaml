@@ -1,0 +1,19 @@
+name: "Govee LAN Bridge"
+version: "2"
+slug: "govee_lan_bridge"
+description: "Lokale Zonen-Steuerung für Govee H60B0"
+arch:
+  - amd64
+  - aarch64
+image: "swilli23/govee-lan-bridge"
+host_network: true
+init: false
+map:
+  - type: addon_config
+    read_only: false
+    path: /config
+environment:
+  MQTT_HOST: "127.0.0.1"
+  MQTT_PORT: "1883"
+  MQTT_USER: "mqtt"
+  MQTT_PASS: "HIER_PASSWORT_EINTRAGEN"
