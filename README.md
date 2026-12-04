@@ -19,7 +19,7 @@ This add-on lets you run the Govee LAN Bridge natively inside **Home Assistant O
 2. Click the **three dots (`⋮`)** in the top right corner and select **Repositories**.
 3. Paste the URL of this repository and click **Add**:
    ```text
-   https://github.com/dreckbaer/ha-govee-bridge-clean.git
+   [https://github.com/dreckbaer/ha-govee-bridge-clean.git](https://github.com/dreckbaer/ha-addon-govee-lan-bridge.git)
    ```
 4. Refresh the store (or click **Check for updates**), find **Govee LAN Bridge** under **Custom Govee Bridge**, and click **Install**.
 
